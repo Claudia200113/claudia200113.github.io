@@ -1,0 +1,203 @@
+<!doctype html>
+<!--
+	Phantom by HTML5 UP
+	html5up.net | @ajlkn
+	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
+-->
+<html>
+  <head>
+    <title>Claudia Rodriguez</title>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, user-scalable=no"
+    />
+    <link rel="stylesheet" href="../assets/css/main.css" />
+    <noscript
+      ><link rel="stylesheet" href="../assets/css/noscript.css"
+    /></noscript>
+  </head>
+  <body class="is-preload">
+    <!-- Wrapper -->
+    <div id="wrapper">
+      <!-- Header -->
+      <header id="header">
+        <div class="inner">
+          <!-- Logo -->
+          <a href="../index.html" class="logo">
+            <span class="symbol"><img src="../images/logo.svg" alt="" /></span
+            ><span class="title">Claudia Rodriguez</span>
+          </a>
+
+          <!-- Nav -->
+          <nav>
+            <ul>
+              <li><a href="#menu">Menu</a></li>
+            </ul>
+          </nav>
+        </div>
+      </header>
+
+      <!-- Menu -->
+      <!-- CHANGE -->
+      <nav id="menu">
+        <h2>Menu</h2>
+        <ul>
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="../mainPages/unreal-vfx.html">Unreal VFX</a></li>
+          <li><a href="../mainPages/unreal-tool.html">Unreal Tools</a></li>
+          <li><a href="../mainPages/other.html">Others</a></li>
+          <li><a href="../mainPages/about-me.html">About me</a></li>
+        </ul>
+      </nav>
+
+      <!-- Main -->
+      <div id="main">
+        <div class="inner">
+          <h1 style="color: rgb(5, 167, 67)">Ray Marching Tool</h1>
+          <video class="video-effect" controls>
+            <source
+              src="../media/rayMarching/Raymarching Shader.mp4"
+              type="video/mp4"
+            />
+            Your browser does not support the video tag.
+          </video>
+
+          <p>Ray marching shader programmed in Unreal with HLSL</p>
+
+          <h2>Overview</h2>
+
+          <p>
+            I chose this shader because I wanted to gain a better understanding
+            of different topics. First, I wanted to learn how to set up an HLSL
+            Custom node inside Unreal Engine and configure it to accept inputs,
+            allowing me to combine my own code with data types already
+            implemented inside the engine.
+          </p>
+
+          <p>
+            I also wanted to better understand how the rendering pipeline works,
+            so I decided to develop a shader that directly interacts with it.
+          </p>
+
+          <p>
+            Finally, this type of shader can be incredibly useful for creating
+            the illusion of complex meshes being rendered, when in reality, the
+            geometry is generated entirely through mathematical calculations.
+          </p>
+
+          <h2>Technical Features</h2>
+
+          <p>
+            The lighting and reflections are calculated entirely in HLSL, making
+            them visible and adjustable even in unlit levels.
+          </p>
+
+          <p>
+            Additionally, the shader is fully customizable, allowing the spher´s
+            size and color to be easily adjusted, as well as the light´s size,
+            color, and position.
+          </p>
+
+          <h2>Technical Limitations</h2>
+
+          <p>
+            Ray Marching is a complex and computationally expensive shader
+            technique. However, there are several techniques that can help
+            optimize it. For example, larger step sizes can be used to cover
+            more distance with each iteration, reducing the step size as the ray
+            gets closer to a surface.
+          </p>
+
+          <p>
+            Additionally, the area in which the shader is evaluated can be
+            limited, preventing the GPU from performing calculations across the
+            entire screen.
+          </p>
+
+          <span class="image main">
+            <img
+              class="project-image"
+              src="../media/rayMarching/showCase2.jpg"
+              alt=""
+              onclick="openLightbox(this)"
+          /></span>
+
+          <span class="image main">
+            <img
+              class="project-image"
+              src="../media/rayMarching/showCase1.jpg"
+              alt=""
+              onclick="openLightbox(this)"
+          /></span>
+
+          <img
+            class="thumb"
+            src="../media/rayMarching/Thumb_RayMarching.jpg"
+            alt=""
+          />
+        </div>
+      </div>
+
+      <!-- Zoom Images -->
+      <div id="lightbox" onclick="closeLightbox()">
+        <img
+          id="lightbox-img"
+          src=""
+          alt=""
+          onclick="event.stopPropagation()"
+        />
+      </div>
+
+      <!-- Footer -->
+      <footer id="footer">
+        <div class="inner">
+          <h2>Follow me!</h2>
+          <ul class="icons">
+            <li>
+              <a
+                href="https://www.artstation.com/claudia_rodriguez"
+                class="icon brands style2 fa-artstation"
+              >
+                <span class="label">ArtStation</span>
+              </a>
+            </li>
+            <li>
+              <a
+                href="https://github.com/Claudia200113?tab=repositories"
+                class="icon brands style2 fa-github"
+                ><span class="label">GitHub</span></a
+              >
+            </li>
+            <li>
+              <a
+                href="https://www.linkedin.com/in/claudia-rodriguez-meza1/"
+                class="icon brands style2 fa-linkedin-in"
+              >
+                <span class="label">LinkedIn</span>
+              </a>
+            </li>
+            <li>
+              <a
+                href="mailto:claudiardz.contact@gmail.com"
+                class="icon solid style2 fa-envelope"
+                ><span class="label">Email</span></a
+              >
+            </li>
+          </ul>
+          <ul class="copyright">
+            <!--<li>&copy; Untitled. All rights reserved</li>-->
+            <li>Design: <a href="http://html5up.net">HTML5 UP</a></li>
+          </ul>
+        </div>
+      </footer>
+    </div>
+
+    <!-- Scripts -->
+    <script src="../assets/js/jquery.min.js"></script>
+    <script src="../assets/js/browser.min.js"></script>
+    <script src="../assets/js/breakpoints.min.js"></script>
+    <script src="../assets/js/util.js"></script>
+    <script src="../assets/js/main.js"></script>
+  </body>
+</html>
